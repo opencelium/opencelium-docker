@@ -13,7 +13,7 @@ OpenCelium's documentation is hosted at [docs.opencelium.io](https://docs.opence
 
 ## Getting started with opencelium-docker
 
-<https://docs.opencelium.io/en/prod/gettinginvolved/installation.html#docker-compose>
+<https://docs.opencelium.io/en/prod/gettinginvolved/installation.html#docker-compose](https://docs.opencelium.io/en/prod/operations/install-packages.html#docker-compose>
 
 ### Information about the docker compose file
 
